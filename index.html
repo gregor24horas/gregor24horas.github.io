@@ -97,7 +97,7 @@ section{padding:64px 0}
 .photos .sec-head p{color:#cfc9c2}
 .photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .photo-card{border-radius:var(--radius);overflow:hidden;background:#242220}
-.photo-card img{width:100%;height:300px;object-fit:cover}
+.photo-card img,.photo-card video{width:100%;height:300px;object-fit:cover;display:block}
 .photo-card div{padding:20px 22px 24px}
 .photo-card p{color:#cfc9c2;margin-top:6px}
 
@@ -137,7 +137,7 @@ form{background:var(--surface);border:1px solid var(--line);border-radius:22px;p
 .contact-list li{display:flex;gap:12px;align-items:flex-start}
 .contact-list svg{width:23px;height:23px;color:var(--orange);flex:none;margin-top:2px}
 .contact-list b{display:block}
-.contact-list a{font-weight:600;padding:2px 0}
+.contact-list a{font-weight:600;padding:2px 0;text-decoration:none}
 .contact-list span{color:var(--muted)}
 
 /* faq */
@@ -192,7 +192,6 @@ video::-webkit-media-controls{display:none!important}
 <div class="strip">
   <div class="wrap">
     <span>Barcelona · Urgencias 24 horas, todos los días</span>
-    <a href="tel:+34640919403">640 91 94 03</a>
   </div>
 </div>
 
@@ -467,13 +466,11 @@ video::-webkit-media-controls{display:none!important}
     </div>
   </div>
 </section>
-<style>.bgv{position:relative!important;overflow:hidden!important;isolation:isolate;background:#111}article.bgv{min-height:360px;display:flex;flex-direction:column;justify-content:flex-end}.bgv>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}.bgv::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.74));z-index:1;pointer-events:none}.bgv>*:not(video){position:relative;z-index:2}.bgv>img{display:none!important}.bgv h1,.bgv h2,.bgv h3{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.65)}.bgv p{color:#f5f0e8!important;text-shadow:0 1px 8px rgba(0,0,0,.7)}</style><script>(function(){var m=[["exteriores que aguantan","https://videos.pexels.com/video-files/18301517/18301517-hd_720_1280_60fps.mp4"],["reparaciones sin vueltas","https://videos.pexels.com/video-files/7584858/7584858-hd_1280_720_25fps.mp4"],["pintamos esta semana","https://videos.pexels.com/video-files/5583171/5583171-hd_1280_720_25fps.mp4"]];document.querySelectorAll("h1,h2,h3").forEach(function(h){var t=h.textContent.toLowerCase();m.forEach(function(x){if(t.indexOf(x[0])>-1){var el=h.closest("header")||h.closest("article")||h.closest("section")||h.parentElement;el.classList.add("bgv");var v=document.createElement("video");v.src=x[1];v.autoplay=true;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.setAttribute("aria-hidden","true");v.preload="auto";var im=el.tagName=="ARTICLE"?el.querySelector("img"):null;if(im&&im.src)v.poster=im.src;el.insertBefore(v,el.firstChild);var p=v.play();if(p)p.catch(function(){});}});});})();</script></main>
+<style>.bgv{position:relative!important;overflow:hidden!important;isolation:isolate;background:#111}article.bgv{min-height:360px;display:flex;flex-direction:column;justify-content:flex-end}.bgv>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}.bgv::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.74));z-index:1;pointer-events:none}.bgv>*:not(video){position:relative;z-index:2}.bgv>img{display:none!important}.bgv h1,.bgv h2,.bgv h3{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.65)}.bgv p{color:#f5f0e8!important;text-shadow:0 1px 8px rgba(0,0,0,.7)}</style><script>(function(){var m=[["exteriores que aguantan","https://videos.pexels.com/video-files/18298542/18298542-hd_720_1280_60fps.mp4"],["reparaciones sin vueltas","https://videos.pexels.com/video-files/7584858/7584858-hd_1280_720_25fps.mp4"],["pintamos esta semana","https://videos.pexels.com/video-files/5583171/5583171-hd_1280_720_25fps.mp4"]];document.querySelectorAll("h1,h2,h3").forEach(function(h){var t=h.textContent.toLowerCase();m.forEach(function(x){if(t.indexOf(x[0])>-1){var el=h.closest("header")||h.closest("article")||h.closest("section")||h.parentElement;el.classList.add("bgv");var v=document.createElement("video");v.src=x[1];v.autoplay=true;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.setAttribute("aria-hidden","true");v.preload="auto";var im=el.tagName=="ARTICLE"?el.querySelector("img"):null;if(im&&im.src)v.poster=im.src;el.insertBefore(v,el.firstChild);var p=v.play();if(p)p.catch(function(){});}});});})();</script></main>
 
 <footer>
   <div class="wrap">
     <p class="brand">Pintores <span>Gregor 24H</span></p>
-    <p>Carrer de Pujades 126, 08005 Barcelona · <a href="tel:+34640919403">640 91 94 03</a> · <a href="mailto:info@gregor24horas.com">info@gregor24horas.com</a></p>
-    <p>gregor24horas.com</p>
   </div>
 </footer>
 
